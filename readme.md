@@ -8,4 +8,4 @@ Key design points:
 - The checkout summary computes the total dynamically at runtime instead of storing it as a separate field.
 - API controllers and service helpers have been reorganized for clarity and maintainability.
 
-The code has been adjusted from its original reference implementation to use clearer naming and a more idiomatic structure while retaining the same business behavior.
+The code has been adjusted from its reference, built as a learning exercise in Service Fabric architecture — implements a REST API with stateful checkout and product catalog services.
